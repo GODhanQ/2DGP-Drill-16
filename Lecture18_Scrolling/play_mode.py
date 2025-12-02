@@ -29,9 +29,14 @@ def init():
 
     common.boy = Boy()
     game_world.add_object(common.boy, 1)
+    game_world.add_collision_pair('boy:ball', common.boy, None)
 
-    common.ball = Ball()
-    game_world.add_object(common.ball, 1)
+    balls = [Ball() for _ in range(20)]
+    for ball in balls:
+        game_world.add_object(ball, 1)
+        game_world.add_collision_pair('boy:ball', None, ball)
+
+
 
 def finish():
     game_world.clear()
