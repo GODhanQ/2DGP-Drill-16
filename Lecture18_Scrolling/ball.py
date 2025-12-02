@@ -21,13 +21,13 @@ class Ball:
         sy = self.y - common.court.window_bottom
         self.image.clip_draw(0, 0, Ball.image.w, Ball.image.h, sx, sy)
 
-        # Temp_Left, Temp_Bottom, Temp_Right, Temp_Top = self.get_bb()
-        # Left = Temp_Left - common.court.window_left
-        # Bottom = Temp_Bottom - common.court.window_bottom
-        # Right = Temp_Right - common.court.window_left
-        # Top = Temp_Top - common.court.window_bottom
-        #
-        # draw_rectangle(Left, Bottom, Right, Top)
+        Temp_Left, Temp_Bottom, Temp_Right, Temp_Top = self.get_bb()
+        Left = Temp_Left - common.court.window_left
+        Bottom = Temp_Bottom - common.court.window_bottom
+        Right = Temp_Right - common.court.window_left
+        Top = Temp_Top - common.court.window_bottom
+
+        draw_rectangle(Left, Bottom, Right, Top)
         pass
 
     def update(self):
