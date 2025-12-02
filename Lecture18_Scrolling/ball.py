@@ -34,9 +34,8 @@ class Ball:
         pass
 
     def get_bb(self):
-        # return (self.x - self.collision_width, self.y - self.collision_height,
-        #         self.x + self.collision_width, self.y + self.collision_height)
-        return None
+        return (self.x - self.collision_width, self.y - self.collision_height,
+                self.x + self.collision_width, self.y + self.collision_height)
 
     def handle_collision(self, group, other):
         match group:
