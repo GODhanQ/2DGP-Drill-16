@@ -13,8 +13,8 @@ class Ball:
         self.x = x if x else random.randint(100, common.court.w - 100)
         self.y = y if y else random.randint(100, common.court.h - 100)
 
-        # self.collision_width = 10
-        # self.collision_height = 10
+        self.collision_width = 10
+        self.collision_height = 10
 
     def draw(self):
         # sx = self.x - common.court.window_left
