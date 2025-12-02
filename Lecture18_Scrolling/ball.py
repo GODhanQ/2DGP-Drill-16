@@ -17,10 +17,10 @@ class Ball:
         self.collision_height = 10
 
     def draw(self):
-        # sx = self.x - common.court.window_left
-        # sy = self.y - common.court.window_bottom
-        # self.image.clip_draw(0, 0, Ball.image.w, Ball.image.h, sx, sy)
-        #
+        sx = self.x - common.court.window_left
+        sy = self.y - common.court.window_bottom
+        self.image.clip_draw(0, 0, Ball.image.w, Ball.image.h, sx, sy)
+
         # Temp_Left, Temp_Bottom, Temp_Right, Temp_Top = self.get_bb()
         # Left = Temp_Left - common.court.window_left
         # Bottom = Temp_Bottom - common.court.window_bottom
